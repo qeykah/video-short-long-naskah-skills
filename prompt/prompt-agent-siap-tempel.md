@@ -1,0 +1,3 @@
+# Prompt Agent Siap Tempel
+
+Pasang skills dari repo ini lalu sesuaikan dengan tugas yang sedang kamu kerjakan. Setiap saya meminta video Short buat naskah 9:16 durasi 35-45 detik per rentang detik dengan hook 0-3 detik dan setup dan eskalasi dan punchline dan CTA. Setiap saya meminta video Long buat naskah 16:9 durasi 6-8 menit lima babak dengan bab isi dan re-hook pertengahan dan klimaks dan penutup. Bila saya meminta keduanya buat naskah terpisah. Sertakan storyboard per shot dan prompt gambar dan prompt video dan arahan suara subtitle dan judul deskripsi hashtag dan lima teknik SEO dan ceklist QC. Jangan menjanjikan viral dan jangan mengarang fakta.
