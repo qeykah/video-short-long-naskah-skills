@@ -34,3 +34,11 @@ Struktur umum repo ini diadaptasi dari ide workflow kreator yang ditemukan di Gi
 - flowith-ai/viral-shorts-kit https://github.com/flowith-ai/viral-shorts-kit kode MIT dan film prompt naskah CC BY 4.0 menurut README repo itu. Ide yang diadaptasi hanya gagasan format Short faceless dan kewajiban riset fakta dan label AI. Tidak ada prompt dan tidak ada naskah dan tidak ada kode dari repo itu yang dipakai.
 
 Repo lain yang terlihat saat pencarian tetapi lisensinya tidak jelas tidak diadaptasi isinya.
+
+## Pendukung animasi visual dan produksi video 3D
+
+Repo ini sekarang punya `panduan/pendukung-animasi-visual-3d.md`.
+Panduan itu adaptasi metode anime.js dan react-spring dan PixiJS dan p5.js dan D3 untuk gerakan pendukung naskah dari hook sampai penutup.
+Panduan membantu agent memilih library untuk gerakan halus dan partikel dan simulasi dan visual data dan lapisan kedalaman pseudo 3D.
+Kode repo asing tidak dijalankan dan tidak disalin.
+Lisensi tiap library wajib dicek ulang sebelum dipakai.
